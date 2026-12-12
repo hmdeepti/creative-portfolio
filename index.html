@@ -53,7 +53,7 @@ nav ul a:hover{color:var(--ink)}
 .portrait .arch{aspect-ratio:4/5;border-radius:200px 200px 0 0;overflow:hidden;background:var(--sand)}
 .portrait .arch img{width:100%;height:100%;object-fit:cover}
 .portrait .caption{position:absolute;left:-36px;bottom:40px;background:var(--paper);padding:16px 20px;border:1px solid var(--line);max-width:220px}
-.portrait .caption b{font-family:"Playfair Display";font-weight:500;font-size:34px;display:block;line-height:1}
+.portrait .caption b{font-family:"Playfair Display";font-weight:500;font-size:30px;display:block;line-height:1.05;margin-bottom:4px}
 .portrait .caption span{font-size:13px;color:var(--muted)}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:50px}.portrait{justify-self:center}.portrait .caption{left:-10px}}
 
@@ -131,10 +131,10 @@ nav ul a:hover{color:var(--ink)}
 @media(max-width:860px){.datagrid{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 52px}}
 
 /* leadership */
-.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
-.event{background:var(--paper);padding:38px;border:1px solid var(--line)}
+.lead-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.event{background:var(--paper);padding:32px;border:1px solid var(--line)}
 .event .yr{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-.event h3{font-size:40px;margin:10px 0 4px}
+.event h3{font-size:34px;margin:10px 0 4px}
 .event .role{color:var(--muted);font-size:15px;margin-bottom:18px}
 .event ul{list-style:none}
 .event li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
@@ -143,11 +143,11 @@ nav ul a:hover{color:var(--ink)}
 .figs div:last-child{border-right:0}
 .figs b{font-family:"Playfair Display";font-weight:500;font-size:44px;display:block;line-height:1}
 .figs span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-@media(max-width:860px){.lead-grid{grid-template-columns:1fr}.event{padding:28px}}
+@media(max-width:960px){.lead-grid{grid-template-columns:1fr}.event{padding:28px}}
 @media(max-width:520px){.figs{grid-template-columns:1fr}.figs div{border-right:0;border-bottom:1px solid var(--line)}.figs div:last-child{border-bottom:0}}
 
 /* duo */
-.duo{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.duo{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
 .gallery{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;margin-top:26px;height:440px}
 .gallery img{width:100%;height:100%;object-fit:cover;border-radius:4px}
 .gallery img:first-child{grid-row:1/3}
@@ -165,6 +165,31 @@ nav ul a:hover{color:var(--ink)}
 .links a{text-decoration:none;font-size:15px;border-bottom:1px solid var(--accent);padding-bottom:3px}
 .links a:hover{color:var(--accent)}
 footer{padding:28px 0;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* gear + photos */
+.gear{background:var(--paper);border:1px solid var(--line);padding:32px}
+.kit{display:grid;grid-template-columns:80px 1fr;row-gap:2px;padding:14px 0;border-top:1px solid var(--line)}
+.kit .k{grid-row:1/3;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);padding-top:6px}
+.kit b{font-family:"Playfair Display";font-weight:500;font-size:26px;line-height:1.1}
+.kit .d{font-size:14px;color:var(--muted)}
+.photos{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.photos .feat{grid-column:span 2;grid-row:span 2;position:relative;min-height:300px}
+.photos .feat img{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:center 60%}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;transition:transform .3s}
+.photos a:hover img,.dcreels a:hover img{transform:translateY(-4px)}
+.dcreels{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.dcreels a{position:relative;display:block}
+.dcreels img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;transition:transform .3s}
+.dcreels span{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center;font-size:11px}
+@media(max-width:900px){.photos,.dcreels{grid-template-columns:repeat(3,1fr)}.photos .feat{grid-column:span 3;grid-row:auto;min-height:0}.photos .feat img{position:static;aspect-ratio:3/4}}
+/* data projects */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.pcard{border:1px solid var(--darkline);padding:26px;display:flex;flex-direction:column}
+.pcard .pk{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A99E91}
+.pcard h3{font-size:25px;color:var(--sand);margin:10px 0 10px}
+.pcard p{font-size:14.5px;color:#CFC6BA;flex:1}
+.pcard a{margin-top:16px;font-size:13px;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--accent);align-self:flex-start;padding-bottom:2px}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -177,6 +202,7 @@ footer{padding:28px 0;text-align:center;font-size:12px;letter-spacing:.14em;text
     <li><a href="#process">Process</a></li>
     <li><a href="#numbers">Insights</a></li>
     <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#projects">Data</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -194,7 +220,7 @@ footer{padding:28px 0;text-align:center;font-size:12px;letter-spacing:.14em;text
     </div>
     <div class="portrait">
       <div class="arch"><img src="assets/me.jpg" alt="Portrait of Deepti"></div>
-      <div class="caption"><b>564K</b><span>views on a single Reel, 98% from non-followers</span></div>
+      <div class="caption"><b>Half a million</b><span>views on a single Reel, 98% from non-followers</span></div>
     </div>
   </div>
 </header>
@@ -211,7 +237,6 @@ footer{padding:28px 0;text-align:center;font-size:12px;letter-spacing:.14em;text
       <div class="stat"><b>3.5K</b><span>Profile visits</span></div>
       <div class="stat"><b>13</b><span>Reels made</span></div>
     </div>
-    <p class="note">Instagram Professional dashboard, last 90 days, read on 29 Nov 2026.</p>
   </div>
 </section>
 
@@ -299,7 +324,7 @@ Keywords for search
     <div class="steps">
       <div class="step"><div class="n">01</div><h3>Spot the moment</h3><p>Something small and very German that made me laugh or confused me.</p></div>
       <div class="step"><div class="n">02</div><h3>Write the hook</h3><p>First line on screen, then the twist. If it doesn't land in one second, I rewrite it.</p></div>
-      <div class="step"><div class="n">03</div><h3>Shoot &amp; edit</h3><p>Phone or DSLR, then a tight cut in CapCut, InShot or VN, with text kept clear of Instagram's buttons.</p></div>
+      <div class="step"><div class="n">03</div><h3>Shoot &amp; edit</h3><p>iPhone 17 or Nikon Z30, then a tight cut in CapCut, InShot or VN, with text kept clear of Instagram's buttons.</p></div>
       <div class="step"><div class="n">04</div><h3>Post, read, repeat</h3><p>A caption with a share prompt, then I check views, saves, shares and follows and keep what works.</p></div>
     </div>
     <div class="tools">
@@ -332,7 +357,7 @@ Keywords for search
   <div class="wrap">
     <div class="label">06 · Leadership</div>
     <h2>Campaigns with <em>real crowds.</em></h2>
-    <p class="lead">At MVJ College of Engineering in Bangalore I was the Media &amp; Marketing Lead for our two college fests.</p>
+    <p class="lead">At MVJ College of Engineering in Bangalore I was the design and media lead for three college fests in two years.</p>
     <div class="lead-grid">
       <div class="event">
         <div class="yr">2022 – 2024</div>
@@ -354,34 +379,84 @@ Keywords for search
           <li>Kept posts, posters and updates on schedule</li>
         </ul>
       </div>
+      <div class="event">
+        <div class="yr">2022 – 2024</div>
+        <h3>Project Expo</h3>
+        <div class="role">Design &amp; Media Lead</div>
+        <ul>
+          <li>Designed the posters and social posts</li>
+          <li>Ran the media and promotion</li>
+          <li>Worked with the organising team on deadlines</li>
+        </ul>
+      </div>
     </div>
     <div class="figs">
       <div><b>100+</b><span>Volunteers led</span></div>
       <div><b>~30%</b><span>More participation</span></div>
-      <div><b>2</b><span>Fests, 2 years</span></div>
+      <div><b>3</b><span>Fests, 2 years</span></div>
     </div>
   </div>
 </section>
 
-<section class="rule">
-  <div class="wrap duo">
-    <div>
-      <div class="label">07 · Behind the camera</div>
-      <h2 style="font-size:clamp(30px,3.6vw,42px)">Photography, <em>@deep__capturee</em></h2>
-      <p class="lead">I shoot with a DSLR and my phone, with portraits as my favourite style. I also design social creatives, thumbnails and posters in Figma, Canva and Photoshop.</p>
-      <div class="gallery">
-        <img src="assets/cochem-07.jpg" alt="Portrait in a castle courtyard">
-        <img src="assets/cochem-03.jpg" alt="Cochem from the river">
-        <img src="assets/cochem-05.jpg" alt="Castle interior with stained glass">
+<section class="rule" id="camera">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        <div class="label">07 · Behind the camera</div>
+        <h2 style="font-size:clamp(30px,3.6vw,42px)">Photography, <em>@deep__capturee</em></h2>
+        <p class="lead">Portraits, people and places, shot on my Nikon Z30 and iPhone 17. I also design social creatives, thumbnails and posters in Figma, Canva and Photoshop. <span style="font-size:15px">(After moving to Germany I haven't had many chances to shoot, so I don't post much on this account right now.)</span></p>
       </div>
-      <p style="margin-top:22px"><a class="btn" href="https://www.instagram.com/deep__capturee/" target="_blank" rel="noopener">See @deep__capturee ↗</a></p>
+      <div class="gear">
+        <div class="label">My gear</div>
+        <div class="kit"><span class="k">Camera</span><b>Nikon Z30</b><span class="d">Portraits, events and travel</span></div>
+        <div class="kit"><span class="k">Phone</span><b>iPhone 17</b><span class="d">Reels and quick shoots on the go</span></div>
+        <div class="tags"><span class="tag">Portraits</span><span class="tag">Events</span><span class="tag">Travel</span><span class="tag">Reels</span></div>
+      </div>
     </div>
-    <div class="ai">
-      <div class="label">AI in my workflow</div>
-      <h3>Claude checks my posts against my <em style="color:var(--accent)">brand guide</em></h3>
-      <p>I give Claude my brand guide. It drafts captions and on-screen text, then checks each post against the rules before I publish: voice, caption order, hashtags and text placement. I always make the final call.</p>
-      <p>I've also tried AI video with Sora and Google Veo, and AI image tools for ideas and mock-ups.</p>
-      <div class="tags"><span class="tag">Brand checks</span><span class="tag">Caption drafts</span><span class="tag">AI video</span><span class="tag">Human review</span></div>
+    <div class="chart-title" style="margin:44px 0 14px">Photos</div>
+    <div class="photos">
+      <a class="feat" href="https://www.instagram.com/deep__capturee/" target="_blank" rel="noopener"><img src="assets/rotterdam.jpg" alt="Portrait in a red dress under the Cube Houses in Rotterdam" loading="lazy"></a>
+      <a href="https://www.instagram.com/deep__capturee/p/DP-qklxExWa/" target="_blank" rel="noopener"><img src="assets/dc-photo-1.jpg" alt="Portrait of a man in a purple kurta" loading="lazy"></a>
+      <a href="https://www.instagram.com/deep__capturee/p/DPTy1Xbk7Hf/" target="_blank" rel="noopener"><img src="assets/dc-photo-2.jpg" alt="Mother and daughter portrait" loading="lazy"></a>
+      <a href="https://www.instagram.com/deep__capturee/p/DQBTdloE4YL/" target="_blank" rel="noopener"><img src="assets/dc-photo-3.jpg" alt="Portrait in a saree in a garden" loading="lazy"></a>
+      <a href="https://www.instagram.com/deep__capturee/p/DRjOPoTk0Np/" target="_blank" rel="noopener"><img src="assets/dc-photo-4.jpg" alt="Dance performance in three frames" loading="lazy"></a>
+      <a href="https://www.instagram.com/deep__capturee/p/DaYUqHvjSnQ/" target="_blank" rel="noopener"><img src="assets/dc-photo-5.jpg" alt="Portrait in front of a street-art mural" loading="lazy"></a>
+      <a href="https://www.instagram.com/deep__capturee/p/Dc9fkvtjd8T/" target="_blank" rel="noopener"><img src="assets/dc-photo-6.jpg" alt="Night portrait at Hannover's New Town Hall" loading="lazy"></a>
+    </div>
+    <div class="chart-title" style="margin:34px 0 14px">Reels</div>
+    <div class="dcreels">
+      <a href="https://www.instagram.com/deep__capturee/reel/C5yIGKvCrj4/" target="_blank" rel="noopener"><img src="assets/dc-reel-1.jpg" alt="Billiards reel" loading="lazy"><span>▶</span></a>
+      <a href="https://www.instagram.com/deep__capturee/reel/C8LrYXfSLHp/" target="_blank" rel="noopener"><img src="assets/dc-reel-2.jpg" alt="Portrait reel in front of a colourful wall" loading="lazy"><span>▶</span></a>
+      <a href="https://www.instagram.com/deep__capturee/reel/DNGCBzvT2qV/" target="_blank" rel="noopener"><img src="assets/dc-reel-3.jpg" alt="Portrait reel in a pink saree" loading="lazy"><span>▶</span></a>
+      <a href="https://www.instagram.com/deep__capturee/reel/DRph2GBk9Ae/" target="_blank" rel="noopener"><img src="assets/dc-reel-4.jpg" alt="Dance reel" loading="lazy"><span>▶</span></a>
+      <a href="https://www.instagram.com/deep__capturee/reel/DUS4Lu3DZSt/" target="_blank" rel="noopener"><img src="assets/dc-reel-5.jpg" alt="Honnavar trip reel" loading="lazy"><span>▶</span></a>
+      <a href="https://www.instagram.com/deep__capturee/reel/DUvM0-zkwCn/" target="_blank" rel="noopener"><img src="assets/dc-reel-6.jpg" alt="Temple travel reel" loading="lazy"><span>▶</span></a>
+    </div>
+    <p style="margin-top:26px"><a class="btn" href="https://www.instagram.com/deep__capturee/" target="_blank" rel="noopener">See @deep__capturee ↗</a></p>
+  </div>
+</section>
+
+<section class="data" id="projects">
+  <div class="wrap">
+    <div class="label">08 · Data projects</div>
+    <h2>Where analytics <em>meets design.</em></h2>
+    <p class="lead">I study Data Science, and I like turning messy data into a clear picture someone can act on. At the startup DailyGo, this work helped cut booking cancellations by 18% and made worker allocation 25% faster. The same habit shows up in my research job and my own automations.</p>
+    <div class="pgrid">
+      <div class="pcard"><div class="pk">DailyGo · Maps</div><h3>Gig heat map</h3>
+        <p>Maps of where workers live, where gigs happen and where no-shows cluster, filterable by shift. The ops team used them to plan events and backup staff in the right areas.</p>
+        <a href="https://github.com/hmdeepti/gig-heatmap-analysis" target="_blank" rel="noopener">View more on GitHub ↗</a></div>
+      <div class="pcard"><div class="pk">DailyGo · Prediction</div><h3>No-show prediction</h3>
+        <p>Predicts which workers may not show up (long commute, low pay, past no-shows) so the team can send a reminder or a replacement early. Part of the work that cut cancellations by 18%.</p>
+        <a href="https://github.com/hmdeepti/worker-no-show-prediction" target="_blank" rel="noopener">View more on GitHub ↗</a></div>
+      <div class="pcard"><div class="pk">DailyGo · Real time</div><h3>Slot management</h3>
+        <p>Closes events as soon as they are full and finds on-duty workers within 5 km when someone drops out last minute. Real-time tracking like this made worker allocation 25% faster.</p>
+        <a href="https://github.com/hmdeepti/dailygo-realtime-slot-management" target="_blank" rel="noopener">View more on GitHub ↗</a></div>
+      <div class="pcard"><div class="pk">Research job · HSBI</div><h3>SAPI model ranking</h3>
+        <p>An interactive ranking of 19 AI models by accuracy, energy use and size for KI-Akademie OWL. I rebuilt the scores from about 2,200 rows of raw data and designed the charts so non-experts can play with the weights.</p>
+        <a href="https://deepti-hegde.vercel.app" target="_blank" rel="noopener">View on my portfolio ↗</a></div>
+      <div class="pcard"><div class="pk">Case study · n8n</div><h3>A CRM that keeps itself clean</h3>
+        <p>Sales automations built end to end with sample data: messy notes become clean deals, documents file themselves, and every Monday each person gets a short to-do email.</p>
+        <a href="https://github.com/hmdeepti/n8n-automations" target="_blank" rel="noopener">View more on GitHub ↗</a></div>
     </div>
   </div>
 </section>
