@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepti Hegde · Social Media & Content</title>
+<meta name="description" content="Deepti Hegde: social media and content creator behind @decodingdeutschland. Reels, brand voice, campaigns and the numbers behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3EEE7; --paper:#FBF8F4; --ink:#1F1C19; --muted:#6E655C; --line:#D8CFC3;
+  --accent:#B4552D; --sand:#D9C3A5; --sage:#8F9C88; --dark:#23211E; --darkline:#3A3632;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,54px);margin-bottom:18px}
+h2 em,h1 em{font-style:italic;color:var(--accent)}
+.label{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.label::after{content:"";height:1px;width:60px;background:var(--line)}
+.lead{font-size:18px;color:var(--muted);max-width:620px;font-weight:300}
+section{padding:110px 0}
+.rule{border-top:1px solid var(--line)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(243,238,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:"Playfair Display";font-size:21px;text-decoration:none}
+.logo i{color:var(--accent)}
+nav ul{display:flex;gap:30px;list-style:none}
+nav ul a{text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:820px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:80px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero .role{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7vw,92px)}
+.hero p{margin:28px 0 34px;font-size:18px;color:var(--muted);max-width:520px;font-weight:300}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent)}
+.portrait{position:relative;justify-self:end;width:min(380px,100%)}
+.portrait .arch{aspect-ratio:4/5;border-radius:200px 200px 0 0;overflow:hidden;background:var(--sand)}
+.portrait .arch img{width:100%;height:100%;object-fit:cover}
+.portrait .caption{position:absolute;left:-36px;bottom:40px;background:var(--paper);padding:16px 20px;border:1px solid var(--line);max-width:220px}
+.portrait .caption b{font-family:"Playfair Display";font-weight:500;font-size:34px;display:block;line-height:1}
+.portrait .caption span{font-size:13px;color:var(--muted)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:50px}.portrait{justify-self:center}.portrait .caption{left:-10px}}
+
+/* stats row */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:40px}
+.stat{padding:28px 20px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:"Playfair Display";font-weight:500;font-size:clamp(34px,4vw,48px);display:block;line-height:1}
+.stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--line)}.stat:nth-child(2n){border-right:0}.stat:last-child{grid-column:1/-1;border-bottom:0}}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px}
+.reel{text-decoration:none;display:block}
+.reel .screen{aspect-ratio:9/16;border-radius:18px;padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;color:var(--paper);position:relative;overflow:hidden;transition:transform .3s}
+.reel:hover .screen{transform:translateY(-6px)}
+.reel .num{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.reel .hook{font-family:"Playfair Display";font-size:22px;line-height:1.2}
+.reel .play{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:grid;place-items:center;font-size:14px}
+.reel .meta{padding:16px 2px 0}
+.reel .views{font-family:"Playfair Display";font-size:26px}
+.reel .why{font-size:14px;color:var(--muted)}
+.t1{background:var(--accent)}.t2{background:#7A6A58}.t3{background:var(--sage)}.t4{background:var(--dark)}
+@media(max-width:900px){.reels{grid-template-columns:repeat(2,1fr)}}
+
+/* carousel */
+.showcase{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center;margin-top:100px}
+.strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.strip img{width:200px;aspect-ratio:4/5;object-fit:cover;border-radius:4px;scroll-snap-align:start;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tag{border:1px solid var(--line);padding:6px 14px;font-size:12px;letter-spacing:.08em;color:var(--muted);background:var(--paper)}
+@media(max-width:860px){.showcase{grid-template-columns:1fr}}
+
+/* brand */
+.brand{background:var(--paper)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;border-top:1px solid var(--line)}
+.col{padding:30px 30px 10px 0}
+.col+.col{padding-left:30px;border-left:1px solid var(--line)}
+.col h3{font-size:24px;margin-bottom:14px}
+.col ul{list-style:none}
+.col li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);padding:6px 12px;font-size:13px}
+.capbox{font-size:14px;line-height:1.75;background:var(--bg);padding:18px;border-left:2px solid var(--accent);white-space:pre-line;color:var(--ink)}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.col,.col+.col{padding:26px 0;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:46px}
+.step .n{font-family:"Playfair Display";font-style:italic;font-size:54px;color:var(--accent);line-height:1}
+.step h3{font-size:21px;margin:14px 0 8px}
+.step p{font-size:15px;color:var(--muted)}
+.tools{margin-top:50px;padding-top:26px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools .lbl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-right:10px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* data */
+.data{background:var(--dark);color:var(--paper)}
+.data .label{color:#A99E91}.data .label::after{background:var(--darkline)}
+.data .lead{color:#BDB3A6}
+.data h2 em{color:var(--sand)}
+.datagrid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;margin-top:46px}
+.chart-title{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#A99E91;margin-bottom:18px}
+.bar{display:grid;grid-template-columns:160px 1fr 60px;align-items:center;gap:14px;margin:9px 0;font-size:13.5px}
+.bar .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#D9D0C4}
+.bar .track{height:8px;background:var(--darkline)}
+.bar .fill{display:block;height:100%}
+.bar .val{text-align:right;font-variant-numeric:tabular-nums}
+.learn{display:flex;flex-direction:column}
+.learn div{padding:22px 0;border-top:1px solid var(--darkline)}
+.learn div:first-child{border-top:0;padding-top:0}
+.learn h3{font-size:22px;margin-bottom:6px;color:var(--sand)}
+.learn p{font-size:15px;color:#CFC6BA}
+@media(max-width:860px){.datagrid{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 52px}}
+
+/* leadership */
+.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.event{background:var(--paper);padding:38px;border:1px solid var(--line)}
+.event .yr{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.event h3{font-size:40px;margin:10px 0 4px}
+.event .role{color:var(--muted);font-size:15px;margin-bottom:18px}
+.event ul{list-style:none}
+.event li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.figs div{padding:26px 20px;border-right:1px solid var(--line)}
+.figs div:last-child{border-right:0}
+.figs b{font-family:"Playfair Display";font-weight:500;font-size:44px;display:block;line-height:1}
+.figs span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:860px){.lead-grid{grid-template-columns:1fr}.event{padding:28px}}
+@media(max-width:520px){.figs{grid-template-columns:1fr}.figs div{border-right:0;border-bottom:1px solid var(--line)}.figs div:last-child{border-bottom:0}}
+
+/* duo */
+.duo{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.gallery{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;margin-top:26px;height:440px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.gallery img:first-child{grid-row:1/3}
+.ai{background:var(--paper);border:1px solid var(--line);padding:36px}
+.ai h3{font-size:28px;margin-bottom:14px}
+.ai p{color:var(--muted);font-size:15px;margin-bottom:12px}
+@media(max-width:860px){.duo{grid-template-columns:1fr}.gallery{height:340px}}
+
+/* contact */
+.contact{text-align:center;background:var(--paper);border-top:1px solid var(--line)}
+.contact .label{justify-content:center}.contact .label::before{content:"";height:1px;width:60px;background:var(--line)}
+.contact h2{font-size:clamp(40px,6.4vw,78px)}
+.contact .lead{margin:0 auto 40px}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 36px}
+.links a{text-decoration:none;font-size:15px;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.links a:hover{color:var(--accent)}
+footer{padding:28px 0;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">Deepti <i>Hegde</i></a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#brand">Brand</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#numbers">Insights</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="role">Social Media &amp; Content Creator</div>
+      <h1>Content people <em>send to their friends.</em></h1>
+      <p>I'm Deepti, the creator behind @decodingdeutschland, where I make life in Germany a little less confusing. I plan, shoot, edit and write everything myself, and I read the numbers after every post.</p>
+      <div class="btns">
+        <a class="btn solid" href="#work">View my work</a>
+        <a class="btn" href="https://www.instagram.com/decodingdeutschland/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="arch"><img src="assets/me.jpg" alt="Portrait of Deepti"></div>
+      <div class="caption"><b>564K</b><span>views on a single Reel, 98% from non-followers</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="results" style="padding-top:40px">
+  <div class="wrap">
+    <div class="label">01 · Results</div>
+    <h2>Small account, <em>big reach.</em></h2>
+    <p class="lead">I started @decodingdeutschland after moving to Germany in April 2026. With under 300 followers, the right Reels still travelled far.</p>
+    <div class="stats">
+      <div class="stat"><b>605K</b><span>Views</span></div>
+      <div class="stat"><b>332K</b><span>Accounts reached</span></div>
+      <div class="stat"><b>11K</b><span>Interactions</span></div>
+      <div class="stat"><b>3.5K</b><span>Profile visits</span></div>
+      <div class="stat"><b>13</b><span>Reels made</span></div>
+    </div>
+    <p class="note">Instagram Professional dashboard, last 90 days, read on 29 Nov 2026.</p>
+  </div>
+</section>
+
+<section id="work" class="rule">
+  <div class="wrap">
+    <div class="label">02 · Selected work</div>
+    <h2>Reels that worked, <em>and why.</em></h2>
+    <p class="lead">My best Reels share one thing: a small, very German moment, told with a twist, that people want to send to someone.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/reel/DeeeXjVAyZp/" target="_blank" rel="noopener">
+        <div class="screen t1"><span class="num">Reel 01</span><span class="hook">"You missed the 7:30 train… so you catch the 6:45 one"</span><span class="play">▶</span></div>
+        <div class="meta"><div class="views">564K views</div><div class="why">Irony everyone in Germany knows. 308 saves.</div></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DeRo6P0g3ch/" target="_blank" rel="noopener">
+        <div class="screen t2"><span class="num">Reel 02</span><span class="hook">"Current situation in Germany:"</span><span class="play">▶</span></div>
+        <div class="meta"><div class="views">37K views</div><div class="why">Simple, relatable, made to share.</div></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DeMMnxHgG4k/" target="_blank" rel="noopener">
+        <div class="screen t3"><span class="num">Reel 03</span><span class="hook">"You don't ride this rollercoaster, you walk it"</span><span class="play">▶</span></div>
+        <div class="meta"><div class="views">10K views</div><div class="why">A surprising place with a fun twist.</div></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DeZdGzIgcrs/" target="_blank" rel="noopener">
+        <div class="screen t4"><span class="num">Reel 04</span><span class="hook">"POV: you find a free sofa on eBay in Germany"</span><span class="play">▶</span></div>
+        <div class="meta"><div class="views">6.1K views</div><div class="why">A real "only in Germany" moment.</div></div>
+      </a>
+    </div>
+
+    <div class="showcase">
+      <div>
+        <div class="label">Carousel design</div>
+        <h2 style="font-size:clamp(30px,3.6vw,42px)">A castle trip, <em>step by step.</em></h2>
+        <p class="lead">A save-worthy guide to Cochem on a student ticket. I shot the photos, wrote the copy and designed every slide in one consistent look, with one clear idea per slide.</p>
+        <div class="tags"><span class="tag">Photography</span><span class="tag">Copywriting</span><span class="tag">Slide design</span><span class="tag">Made to save</span></div>
+      </div>
+      <div class="strip">
+        <img src="assets/cochem-01.jpg" alt="Slide 1: A fairytale castle trip on my Semesterticket">
+        <img src="assets/cochem-02.jpg" alt="Slide 2: Take a regional train">
+        <img src="assets/cochem-03.jpg" alt="Slide 3: Get off in Cochem">
+        <img src="assets/cochem-04.jpg" alt="Slide 4: Walk up to the Reichsburg">
+        <img src="assets/cochem-05.jpg" alt="Slide 5: Do the castle tour">
+        <img src="assets/cochem-06.jpg" alt="Slide 6: And then this view">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="brand" id="brand">
+  <div class="wrap">
+    <div class="label">03 · Brand voice</div>
+    <h2>My page has <em>a rulebook.</em></h2>
+    <p class="lead">Posts work better when they all look and sound the same. So I wrote a brand guide for my page and I stick to it.</p>
+    <div class="cols">
+      <div class="col">
+        <h3>Voice</h3>
+        <ul>
+          <li>Talk like I'm telling a friend</li>
+          <li>Funny through irony, never forced jokes</li>
+          <li>Let the viewer get the joke</li>
+          <li>Warm, honest, a little dramatic</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Content pillars</h3>
+        <div class="chips"><span class="chip">Germany quirks</span><span class="chip">Culture shocks</span><span class="chip">Desi Kitchen Deutschland</span><span class="chip">Places</span><span class="chip">Shopping</span></div>
+        <p style="margin-top:18px;font-size:15px;color:var(--muted)">Hook in the first second, text on screen, and a looping ending when I can.</p>
+      </div>
+      <div class="col">
+        <h3>Caption formula</h3>
+<div class="capbox">Hook line + 1–2 emojis
+1–3 short lines in my voice
+"Send this to the friend who…"
+📍 City, Germany
+Keywords for search
+3–5 hashtags + #decodingdeutschland</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="label">04 · Process</div>
+    <h2>From idea <em>to insight.</em></h2>
+    <p class="lead">I run the whole thing myself, on a steady schedule.</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Spot the moment</h3><p>Something small and very German that made me laugh or confused me.</p></div>
+      <div class="step"><div class="n">02</div><h3>Write the hook</h3><p>First line on screen, then the twist. If it doesn't land in one second, I rewrite it.</p></div>
+      <div class="step"><div class="n">03</div><h3>Shoot &amp; edit</h3><p>Phone or DSLR, then a tight cut in CapCut, InShot or VN, with text kept clear of Instagram's buttons.</p></div>
+      <div class="step"><div class="n">04</div><h3>Post, read, repeat</h3><p>A caption with a share prompt, then I check views, saves, shares and follows and keep what works.</p></div>
+    </div>
+    <div class="tools">
+      <span class="lbl">Tools</span>
+      <span class="tag">CapCut</span><span class="tag">InShot</span><span class="tag">VN</span><span class="tag">Canva</span><span class="tag">Figma</span><span class="tag">Photoshop</span><span class="tag">Meta Insights</span><span class="tag">Claude</span><span class="tag">Sora / Veo</span><span class="tag">Excel &amp; Google Sheets</span><span class="tag">Power BI</span>
+    </div>
+  </div>
+</section>
+
+<section class="data" id="numbers">
+  <div class="wrap">
+    <div class="label">05 · Insights</div>
+    <h2>I read the numbers <em>too.</em></h2>
+    <p class="lead">I study Data Science, so after a few weeks I put every Reel into a sheet, ran a small audit and a SWOT against two similar creators, and wrote down what to keep and what to stop.</p>
+    <div class="datagrid">
+      <div>
+        <div class="chart-title">Views per Reel, last 90 days (log scale)</div>
+        <div id="chart" aria-label="Views per Reel, last 90 days"></div>
+      </div>
+      <div class="learn">
+        <div><h3>What wins</h3><p>A Germany-only quirk, the joke in the on-screen text in the first second, and something people want to send to a friend.</p></div>
+        <div><h3>What doesn't</h3><p>Pretty places with no story. They look nice and get about 1K views, so now every scenic clip gets a twist.</p></div>
+        <div><h3>The honest number</h3><p>Without the viral Reel, my usual engagement rate is about 3.7%. That's the line I measure new Reels against.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="leadership">
+  <div class="wrap">
+    <div class="label">06 · Leadership</div>
+    <h2>Campaigns with <em>real crowds.</em></h2>
+    <p class="lead">At MVJ College of Engineering in Bangalore I was the Media &amp; Marketing Lead for our two college fests.</p>
+    <div class="lead-grid">
+      <div class="event">
+        <div class="yr">2022 – 2024</div>
+        <h3>VertechX</h3>
+        <div class="role">Media &amp; Marketing Lead</div>
+        <ul>
+          <li>Planned the promotion: posters, social posts and the posting timeline</li>
+          <li>Kept a large volunteer team on deadlines</li>
+          <li>Turned fest updates into content students actually shared</li>
+        </ul>
+      </div>
+      <div class="event">
+        <div class="yr">2022 – 2024</div>
+        <h3>SWAYM</h3>
+        <div class="role">Media &amp; Marketing Lead · Coordinator</div>
+        <ul>
+          <li>Fest coordinator, plus the media and promotion side</li>
+          <li>Ran 5+ training sessions for volunteers</li>
+          <li>Kept posts, posters and updates on schedule</li>
+        </ul>
+      </div>
+    </div>
+    <div class="figs">
+      <div><b>100+</b><span>Volunteers led</span></div>
+      <div><b>~30%</b><span>More participation</span></div>
+      <div><b>2</b><span>Fests, 2 years</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="rule">
+  <div class="wrap duo">
+    <div>
+      <div class="label">07 · Behind the camera</div>
+      <h2 style="font-size:clamp(30px,3.6vw,42px)">Photography, <em>@deep__capturee</em></h2>
+      <p class="lead">I shoot with a DSLR and my phone, with portraits as my favourite style. I also design social creatives, thumbnails and posters in Figma, Canva and Photoshop.</p>
+      <div class="gallery">
+        <img src="assets/cochem-07.jpg" alt="Portrait in a castle courtyard">
+        <img src="assets/cochem-03.jpg" alt="Cochem from the river">
+        <img src="assets/cochem-05.jpg" alt="Castle interior with stained glass">
+      </div>
+      <p style="margin-top:22px"><a class="btn" href="https://www.instagram.com/deep__capturee/" target="_blank" rel="noopener">See @deep__capturee ↗</a></p>
+    </div>
+    <div class="ai">
+      <div class="label">AI in my workflow</div>
+      <h3>Claude checks my posts against my <em style="color:var(--accent)">brand guide</em></h3>
+      <p>I give Claude my brand guide. It drafts captions and on-screen text, then checks each post against the rules before I publish: voice, caption order, hashtags and text placement. I always make the final call.</p>
+      <p>I've also tried AI video with Sora and Google Veo, and AI image tools for ideas and mock-ups.</p>
+      <div class="tags"><span class="tag">Brand checks</span><span class="tag">Caption drafts</span><span class="tag">AI video</span><span class="tag">Human review</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="label">Let's work together</div>
+    <h2>Need someone for <em>your socials?</em></h2>
+    <p class="lead">I'm a Data Science Master's student in Bielefeld, looking for a working student role in social media, content or brand. Fluent in English, learning German.</p>
+    <div class="links">
+      <a href="mailto:hmdeepti05@gmail.com">hmdeepti05@gmail.com</a>
+      <a href="https://www.instagram.com/decodingdeutschland/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/deepti-hegde-mahabaleshwar-1b488325a" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://deepti-hegde.vercel.app" target="_blank" rel="noopener">Tech portfolio</a>
+    </div>
+  </div>
+</section>
+<footer>Deepti Hegde Mahabaleshwar · Bielefeld · 2026</footer>
+
+<script>
+const reels=[["7:30 train → 6:45",564384],["Current situation",37260],["Walk the rollercoaster",10337],["Free sofa on eBay",6104],["India honking vs here",4627],["October in Germany",4445],["Home away from home",3735],["Moved for the dream",2939],["Bread pakoda",1909],["Chai for homesickness",1553],["Fairytale palaces",1406],["No filter October",1282],["Editing 4 trips ago",941]];
+const max=Math.log10(reels[0][1]),min=Math.log10(500);
+const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1)+"K":n;
+document.getElementById("chart").innerHTML=reels.map((r,i)=>`<div class="bar"><span class="lbl">${r[0]}</span><span class="track"><span class="fill" style="width:${((Math.log10(r[1])-min)/(max-min)*100).toFixed(1)}%;background:${i===0?"#C9683E":"#D9C3A5"}"></span></span><span class="val">${fmt(r[1])}</span></div>`).join("");
+</script>
+</body>
+</html>
